@@ -1,6 +1,13 @@
-# WaferWorks
+# WaferWorks — interactive photolithography simulator: how a computer chip is printed
 
-**How a chip is printed — an isometric fab that runs real diffraction physics in your browser.**
+**An isometric chip fab that runs real Abbe diffraction physics in your browser.**
+Learn how semiconductor lithography works by driving it: EUV vs DUV (ArF immersion),
+numerical aperture, k₁, half-pitch, dipole and annular illumination, dose, defocus,
+multi-patterning, resist and etch.
+
+**▶ Try it live:** https://rachokthebot-dev.github.io/waferworks/
+
+[![WaferWorks isometric fab: a wafer at the Film Yard, the aerial-image plot computed live, and the scanner controls for source, NA, half-pitch, illumination and dose](docs/screenshots/waferworks-isometric-fab.webp)](https://rachokthebot-dev.github.io/waferworks/)
 
 An interactive explainer for semiconductor photolithography. A wafer travels a ring road,
 and one lap is one mask layer: a blank film goes on, resist is spun and baked, the scanner
@@ -12,7 +19,7 @@ No build step, no dependencies, no network calls. Open `index.html` and it runs.
 
 ---
 
-## The point
+## Why lithography hits a resolution wall
 
 Almost everything strange about modern chipmaking — immersion scanners, multi-patterning,
 twenty years and roughly ten billion dollars spent getting EUV to work — is a response to
@@ -44,7 +51,7 @@ reason the interesting parts of this page can be trusted.
 | Drop **dose** at a small feature | Read the photon count, then the stochastic failure rate. |
 | **Annular + 200 nm defocus** | The inspection fails and the wafer takes the rework spur. It is not scripted. |
 
-## The branch is real
+## Inspection, rework and scrap are computed, not scripted
 
 Between develop and etch the wafer is inspected. If the pattern is out of spec the resist is
 stripped and the wafer goes back to the coater — the road cutting across the middle of the
@@ -59,7 +66,7 @@ on it.
 
 ---
 
-## How much of it is real
+## How much of the physics is real
 
 Half the value of a page like this is knowing which numbers to trust.
 
@@ -186,3 +193,7 @@ you have already read.
 
 Built with the [isometric-explainer](https://github.com/LaurentiuGabriel/learnscape) skill.
 All code and copy original. MIT.
+
+## License
+
+MIT, see [`LICENSE`](LICENSE).
